@@ -6,12 +6,12 @@ widget_spacing = 8
 capsule = true
 capsule_fill = "surface_container"
 capsule_opacity = 0.85
-capsule_padding = 8
+capsule_padding = 10
 capsule_radius = 16
 
 
 start  = ["arch", "workspaces", "group:system"]
-center = ["clock", "weather", "ai_usage" ]
+center = ["wallpaper", "clock", "weather", "ai_usage" ]
 end    = ["media", "tray", "battery", "network", "wallhaven"]
 
 # ───────── Left ─────────
@@ -19,10 +19,8 @@ end    = ["media", "tray", "battery", "network", "wallhaven"]
 type = "launcher"                                   # click opens the launcher
 custom_image = "~/.config/noctalia/logo.svg"        # any Arch logo image
 
-
 [widget.workspaces]
 style = "regular"               # regular | minimal | focus_hint
-
 show_labels = true              # Show workspace labels
 label_source = "id"             # id | name
 
@@ -48,6 +46,10 @@ enabled = true
 
 
 # ───────── Center ─────────
+[wallpaper]
+enabled = true
+directory = "/home/shine/Pictures/Wallpapers"
+fill_mode = "crop"
 
 [widget.ai_usage]
 type = "felipeartur/ai-usagebar:bar"
@@ -57,7 +59,9 @@ quota_window = "weekly"
 auto_providers = [ "openai", "claude" ] 
 
 [widget.clock]
-format = "{:%a %d %b  %H:%M}"
+format = "{:%H:%M}\n{:%d.%m.%Y}"
+font_scale = 1.5
+font_weight = 600
 
 [widget.weather]
 max_length = 180

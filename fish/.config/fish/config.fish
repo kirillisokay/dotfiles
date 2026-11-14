@@ -16,6 +16,7 @@ alias ls 'eza -lh --group-directories-first --icons=auto'
 alias lsa 'eza -lha --group-directories-first --icons=auto'
 alias lt 'eza --tree --level=2 --long --icons --git'
 alias lta 'eza --tree --level=2 --long --icons --git --all'
+alias tdl 'zellij --layout ~/.config/zellij/layouts/tdl.kdl'
 
 if status is-interactive
     # Prompt
