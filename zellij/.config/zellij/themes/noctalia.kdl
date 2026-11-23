@@ -1,0 +1,15 @@
+themes {
+  noctalia {
+    fg "#bfbdb6"
+    bg "#0b0e14"
+    black "#11151c"
+    red "#ea6c73"
+    green "#7fd962"
+    yellow "#f9af4f"
+    blue "#53bdfa"
+    magenta "#cda1fa"
+    cyan "#90e1c6"
+    white "#c7c7c7"
+    orange "#eaa46c"
+  }
+}
