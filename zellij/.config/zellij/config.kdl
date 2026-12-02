@@ -503,3 +503,4 @@ layout_dir "~/.config/zellij/layouts"
 // Whether to show the current mode's keys in a corner while the bar that would show them is hidden
 // default is true
 // mode_hints_when_bars_hidden false
+show_startup_tips false
