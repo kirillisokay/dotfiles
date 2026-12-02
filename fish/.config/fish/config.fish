@@ -3,8 +3,8 @@ source /usr/share/cachyos-fish-config/cachyos-config.fish
 function fish_greeting
 end
 
-set -gx EDITOR helix
-set -gx VISUAL helix
+set -gx EDITOR ms
+set -gx VISUAL ms
 set -gx SSH_AUTH_SOCK "$XDG_RUNTIME_DIR/ssh-agent.socket"
 
 #aliases

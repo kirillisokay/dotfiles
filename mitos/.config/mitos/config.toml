@@ -1,4 +1,4 @@
-theme = "ayu_dark"
+theme = "noctalia"
 
 [editor]
 mouse = false
@@ -29,7 +29,7 @@ right = [
     "file-name",
     "separator",
     "spacer",
-    "version-control",
+    "branch",
     "spacer",
     "separator",
     "file-modification-indicator",

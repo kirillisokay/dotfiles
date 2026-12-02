@@ -1,0 +1,4 @@
+[theme.templates.user.mitos]
+input_path = "templates/mitos.toml"
+output_path = "$XDG_CONFIG_HOME/mitos/themes/noctalia.toml"
+post_hook = "pkill -USER1 -x ms || true"
