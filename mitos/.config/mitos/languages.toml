@@ -72,11 +72,11 @@ formatter = { command = "goimports"}
 indent = { tab-width = 2, unit = "\t"}
 language-servers = ["scls", "gopls"]
 
-[language-server.phpactor]
-command = "phpactor"
-args = [ "language-server" ]
+[language-server.intelephense]
+command = "intelephense"
+args = ["--stdio"]
 
 [[language]]
 name = "php"
-language-servers = [ "phpactor", "vscode-html-language-server" ]
-# auto-format = true
+language-servers = ["intelephense"]
+auto-format = true

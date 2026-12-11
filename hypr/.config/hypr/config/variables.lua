@@ -2,7 +2,7 @@
 
 TERMINAL     = "foot"
 FILE_MANAGER = "luciole"
-BROWSER      = "waterfox"
+BROWSER      = "helium-browser"
 EDITOR       = "gnome-text-editor --new-window"
 CALCULATOR   = "gnome-calculator"
 
