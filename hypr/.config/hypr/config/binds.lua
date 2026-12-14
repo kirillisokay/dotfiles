@@ -100,8 +100,6 @@ hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd(noctCall .. "panel-toggle sessio
 hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e btop"))
 hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e lazydocker"))
 hl.bind(mainMod .. " + SHIFT + G", hl.dsp.exec_cmd(launchPrefix .. "Telegram"))
-hl.bind(mainMod .. " + SHIFT + O", hl.dsp.exec_cmd(launchPrefix .. "obsidian"))
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd(launchPrefix .. "filezilla"))
 hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd(launchPrefix .. "geary"))
 hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd(launchPrefix .. "ytm-rs"))
 
